@@ -1,0 +1,8 @@
+{
+  "app_name": "InfraBot48",
+  "model": "gemini",
+  "version": "1.0.0",
+  "log_level": "INFO",
+  "max_retries": 3,
+  "timeout": 30
+}
